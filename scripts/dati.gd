@@ -97,6 +97,7 @@ static func pista_info(pid: String) -> Dictionary:
 static func giri_per(pid: String, gioco: String) -> int:
 	var tab := {"bucketeyo": [3, 2], "niedra": [3, 2], "gomez": [3, 2], "vasel": [3, 2],
 		"adriana": [3, 3], "yunta": [4, 4], "pullinger": [3, 3], "verghn": [3, 3], "lanius": [4, 4],
-		"fraley": [4, 4], "snug": [3, 2], "wellington": [4, 3]}
+		"fraley": [4, 4], "snug": [3, 2], "wellington": [4, 3],
+		"snug_stradale": [3, 2], "wellington_stradale": [4, 3], "renay": [3, 2], "renay_interno": [3, 2]}
 	var v: Array = tab.get(pid, [3, 3])
 	return v[0] if gioco == "GP" else v[1]

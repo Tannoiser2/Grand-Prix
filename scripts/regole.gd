@@ -21,6 +21,7 @@ static func pagine() -> Array:
 		["t", "Vince il giocatore che, sommando i punti delle posizioni d'arrivo di tutte le sue auto (e i bonus in Thunder Alley), totalizza di più. Una gara dura da 1 a 4 giri secondo la pista."],
 		["h", "In questa versione"],
 		["t", "Tutte le carte sono tradotte in italiano con la grafica originale. Puoi correre contro la IA, con più persone sullo stesso schermo, con la TV come tavolo e i telefoni come mano di carte (QR code), oppure online con il codice della stanza. Le piste di Grand Prix e Thunder Alley si possono usare con entrambi i regolamenti, come previsto dalle regole ufficiali."],
+		["t", "Snug Harbor, Wellington e Renay Heckman hanno due percorsi sullo stesso tabellone: l'ovale (o l'anello esterno) e il percorso stradale o interno. Nell'app sono due piste distinte da scegliere nella preparazione."],
 	]})
 	P.append({"cap": "La pista", "t": "Caselle, settori e corsie", "b": [
 		["img", "piste/mini/bucketeyo.webp", 260],

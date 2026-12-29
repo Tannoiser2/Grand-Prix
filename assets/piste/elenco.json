@@ -99,12 +99,48 @@
   "caselle": 245
  },
  {
+  "id": "snug_stradale",
+  "nome": "Snug Harbor (stradale)",
+  "luogo": "Lavallette, New Jersey",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 62,
+  "caselle": 184
+ },
+ {
   "id": "wellington",
   "nome": "Wellington (ovale)",
   "luogo": "South St. Paul, Minnesota",
   "gioco": "TA",
-  "giri": 3,
+  "giri": 4,
   "settori": 37,
   "caselle": 154
+ },
+ {
+  "id": "wellington_stradale",
+  "nome": "Wellington (stradale)",
+  "luogo": "South St. Paul, Minnesota",
+  "gioco": "TA",
+  "giri": 4,
+  "settori": 57,
+  "caselle": 195
+ },
+ {
+  "id": "renay",
+  "nome": "Renay Heckman (anello)",
+  "luogo": "Kittanning, Pennsylvania",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 51,
+  "caselle": 148
+ },
+ {
+  "id": "renay_interno",
+  "nome": "Renay Heckman (interno)",
+  "luogo": "Kittanning, Pennsylvania",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 65,
+  "caselle": 184
  }
 ]
