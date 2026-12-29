@@ -1,0 +1,83 @@
+[
+ {
+  "id": "bucketeyo",
+  "nome": "Bucketeyo Park",
+  "luogo": "Saint Paul, Minnesota",
+  "gioco": "GP",
+  "giri": 3,
+  "settori": 56,
+  "caselle": 180
+ },
+ {
+  "id": "niedra",
+  "nome": "Niedra Cebulskie Speedway",
+  "luogo": "Cincinnati, USA",
+  "gioco": "GP",
+  "giri": 3,
+  "settori": 51,
+  "caselle": 163
+ },
+ {
+  "id": "gomez",
+  "nome": "Circuito Dr. Tomás Gómez",
+  "luogo": "Badajoz, Spagna",
+  "gioco": "GP",
+  "giri": 3,
+  "settori": 60,
+  "caselle": 177
+ },
+ {
+  "id": "vasel",
+  "nome": "Vasel Towers Circuit",
+  "luogo": "Seul, Corea del Sud",
+  "gioco": "GP",
+  "giri": 3,
+  "settori": 48,
+  "caselle": 138
+ },
+ {
+  "id": "yunta",
+  "nome": "Yunta Brothers Velodrome",
+  "luogo": "Los Angeles, California",
+  "gioco": "TA",
+  "giri": 4,
+  "settori": 28,
+  "caselle": 100
+ },
+ {
+  "id": "adriana",
+  "nome": "Saint Adriana Speedway",
+  "luogo": "Tenerife, Spagna",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 48,
+  "caselle": 222
+ },
+ {
+  "id": "pullinger",
+  "nome": "Pullinger's Pyramid",
+  "luogo": "Glassboro, New Jersey",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 44,
+  "caselle": 163
+ },
+ {
+  "id": "verghn",
+  "nome": "Verghn's Grove",
+  "luogo": "Columbus, Ohio",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 50,
+  "caselle": 159
+ },
+ {
+  "id": "lanius",
+  "nome": "Launius Raceway",
+  "luogo": "Atlanta, Georgia",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 32,
+  "caselle": 96
+ }
+]

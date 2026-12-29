@@ -1,0 +1,3537 @@
+{
+ "gp_corsa": [
+  {
+   "id": 0,
+   "en": "Slingshot",
+   "nome": "Fionda",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c00.webp"
+  },
+  {
+   "id": 1,
+   "en": "Slingshot",
+   "nome": "Fionda",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c01.webp"
+  },
+  {
+   "id": 2,
+   "en": "Conservative",
+   "nome": "Prudenza",
+   "vel": 4,
+   "box": 2,
+   "mov": "linea",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c02.webp"
+  },
+  {
+   "id": 3,
+   "en": "Conservative",
+   "nome": "Prudenza",
+   "vel": 4,
+   "box": 2,
+   "mov": "linea",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c03.webp"
+  },
+  {
+   "id": 4,
+   "en": "Conservative",
+   "nome": "Prudenza",
+   "vel": 4,
+   "box": 2,
+   "mov": "linea",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c04.webp"
+  },
+  {
+   "id": 5,
+   "en": "Conservative",
+   "nome": "Prudenza",
+   "vel": 4,
+   "box": 2,
+   "mov": "linea",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c05.webp"
+  },
+  {
+   "id": 6,
+   "en": "Conservative",
+   "nome": "Prudenza",
+   "vel": 4,
+   "box": 2,
+   "mov": "linea",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c06.webp"
+  },
+  {
+   "id": 7,
+   "en": "Conservative",
+   "nome": "Prudenza",
+   "vel": 4,
+   "box": 2,
+   "mov": "linea",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c07.webp"
+  },
+  {
+   "id": 8,
+   "en": "Clean Air",
+   "nome": "Aria pulita",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "clean",
+   "testo": "Se dopo il movimento da 4 l'auto attiva è sola nel suo settore e non è in testa alla gara, può avanzare di quanti settori vuole senza entrare nel settore di un'auto in pista. Si mette in qualsiasi corsia, ma in fila dietro un'altra auto.",
+   "img": "gp/c08.webp"
+  },
+  {
+   "id": 9,
+   "en": "Clean Air",
+   "nome": "Aria pulita",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "clean",
+   "testo": "Se dopo il movimento da 4 l'auto attiva è sola nel suo settore e non è in testa alla gara, può avanzare di quanti settori vuole senza entrare nel settore di un'auto in pista. Si mette in qualsiasi corsia, ma in fila dietro un'altra auto.",
+   "img": "gp/c09.webp"
+  },
+  {
+   "id": 10,
+   "en": "Clean Air",
+   "nome": "Aria pulita",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "clean",
+   "testo": "Se dopo il movimento da 4 l'auto attiva è sola nel suo settore e non è in testa alla gara, può avanzare di quanti settori vuole senza entrare nel settore di un'auto in pista. Si mette in qualsiasi corsia, ma in fila dietro un'altra auto.",
+   "img": "gp/c10.webp"
+  },
+  {
+   "id": 11,
+   "en": "Clean Air",
+   "nome": "Aria pulita",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "clean",
+   "testo": "Se dopo il movimento da 4 l'auto attiva è sola nel suo settore e non è in testa alla gara, può avanzare di quanti settori vuole senza entrare nel settore di un'auto in pista. Si mette in qualsiasi corsia, ma in fila dietro un'altra auto.",
+   "img": "gp/c11.webp"
+  },
+  {
+   "id": 12,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "linea",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c12.webp"
+  },
+  {
+   "id": 13,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "linea",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c13.webp"
+  },
+  {
+   "id": 14,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "linea",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c14.webp"
+  },
+  {
+   "id": 15,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "linea",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c15.webp"
+  },
+  {
+   "id": 16,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "linea",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c16.webp"
+  },
+  {
+   "id": 17,
+   "en": "Oversteer",
+   "nome": "Sovrasterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "over",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso l'interno. Se quella casella non è libera o è la corsia box, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "img": "gp/c17.webp"
+  },
+  {
+   "id": 18,
+   "en": "Oversteer",
+   "nome": "Sovrasterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "over",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso l'interno. Se quella casella non è libera o è la corsia box, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "img": "gp/c18.webp"
+  },
+  {
+   "id": 19,
+   "en": "Oversteer",
+   "nome": "Sovrasterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "over",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso l'interno. Se quella casella non è libera o è la corsia box, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "img": "gp/c19.webp"
+  },
+  {
+   "id": 20,
+   "en": "Understeer",
+   "nome": "Sottosterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "under",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso l'esterno. Se quella casella non è libera o è già nella corsia esterna, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "img": "gp/c20.webp"
+  },
+  {
+   "id": 21,
+   "en": "Understeer",
+   "nome": "Sottosterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "under",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso l'esterno. Se quella casella non è libera o è già nella corsia esterna, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "img": "gp/c21.webp"
+  },
+  {
+   "id": 22,
+   "en": "Understeer",
+   "nome": "Sottosterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "under",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso l'esterno. Se quella casella non è libera o è già nella corsia esterna, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "img": "gp/c22.webp"
+  },
+  {
+   "id": 23,
+   "en": "Understeer",
+   "nome": "Sottosterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp"
+   ],
+   "spec": "under",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso l'esterno. Se quella casella non è libera o è già nella corsia esterna, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "img": "gp/c23.webp"
+  },
+  {
+   "id": 24,
+   "en": "Follow the Leader",
+   "nome": "Segui il leader",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c24.webp"
+  },
+  {
+   "id": 25,
+   "en": "Follow the Leader",
+   "nome": "Segui il leader",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c25.webp"
+  },
+  {
+   "id": 26,
+   "en": "Follow the Leader",
+   "nome": "Segui il leader",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c26.webp"
+  },
+  {
+   "id": 27,
+   "en": "Floor It",
+   "nome": "Tutto giù",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c27.webp"
+  },
+  {
+   "id": 28,
+   "en": "Floor It",
+   "nome": "Tutto giù",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c28.webp"
+  },
+  {
+   "id": 29,
+   "en": "Floor It",
+   "nome": "Tutto giù",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c29.webp"
+  },
+  {
+   "id": 30,
+   "en": "Late Brake",
+   "nome": "Staccata al limite",
+   "vel": 6,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "freni"
+   ],
+   "spec": "late",
+   "testo": "Spesi tutti i PM, l'auto attiva può scambiarsi di posto con l'auto subito davanti.",
+   "img": "gp/c30.webp"
+  },
+  {
+   "id": 31,
+   "en": "Late Brake",
+   "nome": "Staccata al limite",
+   "vel": 6,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "freni"
+   ],
+   "spec": "late",
+   "testo": "Spesi tutti i PM, l'auto attiva può scambiarsi di posto con l'auto subito davanti.",
+   "img": "gp/c31.webp"
+  },
+  {
+   "id": 32,
+   "en": "Late Brake",
+   "nome": "Staccata al limite",
+   "vel": 6,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "freni"
+   ],
+   "spec": "late",
+   "testo": "Spesi tutti i PM, l'auto attiva può scambiarsi di posto con l'auto subito davanti.",
+   "img": "gp/c32.webp"
+  },
+  {
+   "id": 33,
+   "en": "Late Brake",
+   "nome": "Staccata al limite",
+   "vel": 6,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "freni"
+   ],
+   "spec": "late",
+   "testo": "Spesi tutti i PM, l'auto attiva può scambiarsi di posto con l'auto subito davanti.",
+   "img": "gp/c33.webp"
+  },
+  {
+   "id": 34,
+   "en": "Late Brake",
+   "nome": "Staccata al limite",
+   "vel": 6,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "freni"
+   ],
+   "spec": "late",
+   "testo": "Spesi tutti i PM, l'auto attiva può scambiarsi di posto con l'auto subito davanti.",
+   "img": "gp/c34.webp"
+  },
+  {
+   "id": 35,
+   "en": "Set the Pace",
+   "nome": "Detta il ritmo",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c35.webp"
+  },
+  {
+   "id": 36,
+   "en": "Set the Pace",
+   "nome": "Detta il ritmo",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c36.webp"
+  },
+  {
+   "id": 37,
+   "en": "Set the Pace",
+   "nome": "Detta il ritmo",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c37.webp"
+  },
+  {
+   "id": 38,
+   "en": "Top Gear",
+   "nome": "Marcia alta",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c38.webp"
+  },
+  {
+   "id": 39,
+   "en": "Top Gear",
+   "nome": "Marcia alta",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c39.webp"
+  },
+  {
+   "id": 40,
+   "en": "Top Gear",
+   "nome": "Marcia alta",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c40.webp"
+  },
+  {
+   "id": 41,
+   "en": "Weaving",
+   "nome": "Zig-zag",
+   "vel": 4,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "weave",
+   "testo": "Ogni spostamento laterale è gratuito, anche se per entrare nella casella sposta lateralmente un'altra auto.",
+   "img": "gp/c41.webp"
+  },
+  {
+   "id": 42,
+   "en": "Weaving",
+   "nome": "Zig-zag",
+   "vel": 4,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "weave",
+   "testo": "Ogni spostamento laterale è gratuito, anche se per entrare nella casella sposta lateralmente un'altra auto.",
+   "img": "gp/c42.webp"
+  },
+  {
+   "id": 43,
+   "en": "Weaving",
+   "nome": "Zig-zag",
+   "vel": 4,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "weave",
+   "testo": "Ogni spostamento laterale è gratuito, anche se per entrare nella casella sposta lateralmente un'altra auto.",
+   "img": "gp/c43.webp"
+  },
+  {
+   "id": 44,
+   "en": "Overtake",
+   "nome": "Sorpasso",
+   "vel": 4,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "swap",
+   "testo": "L'auto attiva può scambiarsi di posto con l'auto subito davanti, al costo di 1 PM. Può superare così più auto nello stesso turno.",
+   "img": "gp/c44.webp"
+  },
+  {
+   "id": 45,
+   "en": "Overtake",
+   "nome": "Sorpasso",
+   "vel": 4,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "swap",
+   "testo": "L'auto attiva può scambiarsi di posto con l'auto subito davanti, al costo di 1 PM. Può superare così più auto nello stesso turno.",
+   "img": "gp/c45.webp"
+  },
+  {
+   "id": 46,
+   "en": "Overtake",
+   "nome": "Sorpasso",
+   "vel": 4,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "swap",
+   "testo": "L'auto attiva può scambiarsi di posto con l'auto subito davanti, al costo di 1 PM. Può superare così più auto nello stesso turno.",
+   "img": "gp/c46.webp"
+  },
+  {
+   "id": 47,
+   "en": "Challenge",
+   "nome": "Sfida",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.",
+   "img": "gp/c47.webp"
+  },
+  {
+   "id": 48,
+   "en": "Challenge",
+   "nome": "Sfida",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.",
+   "img": "gp/c48.webp"
+  },
+  {
+   "id": 49,
+   "en": "Challenge",
+   "nome": "Sfida",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "rischio"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.",
+   "img": "gp/c49.webp"
+  },
+  {
+   "id": 50,
+   "en": "Flat Out",
+   "nome": "A tavoletta",
+   "vel": 9,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "rischio",
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c50.webp"
+  },
+  {
+   "id": 51,
+   "en": "Flat Out",
+   "nome": "A tavoletta",
+   "vel": 9,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "rischio",
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c51.webp"
+  },
+  {
+   "id": 52,
+   "en": "Flat Out",
+   "nome": "A tavoletta",
+   "vel": 9,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "rischio",
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c52.webp"
+  },
+  {
+   "id": 53,
+   "en": "Flat Out",
+   "nome": "A tavoletta",
+   "vel": 9,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "rischio",
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c53.webp"
+  },
+  {
+   "id": 54,
+   "en": "Flat Out",
+   "nome": "A tavoletta",
+   "vel": 9,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "rischio",
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c54.webp"
+  },
+  {
+   "id": 55,
+   "en": "Power Line",
+   "nome": "Traiettoria di potenza",
+   "vel": 7,
+   "box": 4,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c55.webp"
+  },
+  {
+   "id": 56,
+   "en": "Power Line",
+   "nome": "Traiettoria di potenza",
+   "vel": 7,
+   "box": 4,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c56.webp"
+  },
+  {
+   "id": 57,
+   "en": "Solid Line",
+   "nome": "Linea solida",
+   "vel": 6,
+   "box": 3,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c57.webp"
+  },
+  {
+   "id": 58,
+   "en": "Solid Line",
+   "nome": "Linea solida",
+   "vel": 6,
+   "box": 3,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c58.webp"
+  },
+  {
+   "id": 59,
+   "en": "Solid Line",
+   "nome": "Linea solida",
+   "vel": 6,
+   "box": 3,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c59.webp"
+  },
+  {
+   "id": 60,
+   "en": "Solid Line",
+   "nome": "Linea solida",
+   "vel": 6,
+   "box": 3,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c60.webp"
+  },
+  {
+   "id": 61,
+   "en": "Solid Line",
+   "nome": "Linea solida",
+   "vel": 6,
+   "box": 3,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c61.webp"
+  },
+  {
+   "id": 62,
+   "en": "Solid Line",
+   "nome": "Linea solida",
+   "vel": 6,
+   "box": 3,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c62.webp"
+  },
+  {
+   "id": 63,
+   "en": "Solid Line",
+   "nome": "Linea solida",
+   "vel": 6,
+   "box": 3,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c63.webp"
+  },
+  {
+   "id": 64,
+   "en": "Solid Line",
+   "nome": "Linea solida",
+   "vel": 6,
+   "box": 3,
+   "mov": "linea",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c64.webp"
+  },
+  {
+   "id": 65,
+   "en": "Charge",
+   "nome": "Carica",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c65.webp"
+  },
+  {
+   "id": 66,
+   "en": "Charge",
+   "nome": "Carica",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c66.webp"
+  },
+  {
+   "id": 67,
+   "en": "Charge",
+   "nome": "Carica",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c67.webp"
+  },
+  {
+   "id": 68,
+   "en": "Charge",
+   "nome": "Carica",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c68.webp"
+  },
+  {
+   "id": 69,
+   "en": "Fast Pace",
+   "nome": "Ritmo veloce",
+   "vel": 7,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c69.webp"
+  },
+  {
+   "id": 70,
+   "en": "Fast Pace",
+   "nome": "Ritmo veloce",
+   "vel": 7,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c70.webp"
+  },
+  {
+   "id": 71,
+   "en": "Fast Pace",
+   "nome": "Ritmo veloce",
+   "vel": 7,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "img": "gp/c71.webp"
+  },
+  {
+   "id": 72,
+   "en": "Out in Front",
+   "nome": "Davanti a tutti",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c72.webp"
+  },
+  {
+   "id": 73,
+   "en": "Out in Front",
+   "nome": "Davanti a tutti",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c73.webp"
+  },
+  {
+   "id": 74,
+   "en": "Out in Front",
+   "nome": "Davanti a tutti",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c74.webp"
+  },
+  {
+   "id": 75,
+   "en": "Out in Front",
+   "nome": "Davanti a tutti",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "img": "gp/c75.webp"
+  },
+  {
+   "id": 76,
+   "en": "Slingshot",
+   "nome": "Fionda",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c76.webp"
+  },
+  {
+   "id": 77,
+   "en": "Slingshot",
+   "nome": "Fionda",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "L'auto attiva può avanzare in diagonale in una casella vuota, una volta, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "img": "gp/c77.webp"
+  }
+ ],
+ "gp_eventi": [
+  {
+   "id": 9,
+   "en": "Traction Hazard",
+   "nome": "Pericolo aderenza",
+   "bandiera": "giallorossa",
+   "box": 6,
+   "eff": "aderenza",
+   "testo": "Metti una Zona di sicurezza centrata sul settore del leader.",
+   "img": "gp/e09.webp"
+  },
+  {
+   "id": 10,
+   "en": "Traction Hazard",
+   "nome": "Pericolo aderenza",
+   "bandiera": "giallorossa",
+   "box": 7,
+   "eff": "aderenza",
+   "testo": "Metti una Zona di sicurezza centrata sul settore del leader.",
+   "img": "gp/e10.webp"
+  },
+  {
+   "id": 11,
+   "en": "Spin Off",
+   "nome": "Uscita di pista",
+   "bandiera": "gialla",
+   "box": 9,
+   "eff": "uscita",
+   "testo": "L'auto con più segnalini Rischio e Gomme (sommati) esce di pista. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Gomme o Rischio, tocca all'NPC più vicino alla testa.\nToglile tutti i segnalini Rischio e mettila fuori dalla pista accanto al suo settore. Al prossimo turno deve rientrare dal muro esterno con la velocità di uscita box.",
+   "img": "gp/e11.webp"
+  },
+  {
+   "id": 12,
+   "en": "Spin Around",
+   "nome": "Testacoda",
+   "bandiera": "gialla",
+   "box": 0,
+   "eff": "testacoda",
+   "testo": "L'auto con più segnalini Rischio e Gomme (sommati) fa un testacoda. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Gomme o Rischio, tocca all'NPC più vicino alla testa.\nToglile tutti i segnalini Rischio e mettila nella corsia box dello stesso settore con il segnalino Testacoda: non può usare la sosta di questo turno. Al prossimo turno riparte con la velocità di uscita box.",
+   "img": "gp/e12.webp"
+  },
+  {
+   "id": 13,
+   "en": "Brake Failure",
+   "nome": "Rottura dei freni",
+   "bandiera": "nera",
+   "box": 1,
+   "eff": "rottura_freni",
+   "testo": "L'auto con più segnalini Freni ha un guasto ai freni e si ritira dalla gara. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Freni, tocca all'NPC più vicino alla testa.",
+   "img": "gp/e13.webp"
+  },
+  {
+   "id": 14,
+   "en": "Strike the Barrier",
+   "nome": "Contro le barriere",
+   "bandiera": "gialla",
+   "box": 3,
+   "eff": "barriera",
+   "testo": "L'auto con più segnalini Rischio urta le barriere. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Rischio, tocca all'NPC più vicino alla testa.\nToglile tutti i segnalini Rischio e dalle un segnalino Carrozzeria.\nSe è un NPC, si ritira dalla gara.",
+   "img": "gp/e14.webp"
+  },
+  {
+   "id": 15,
+   "en": "Hard Hit",
+   "nome": "Urto violento",
+   "bandiera": "gialla",
+   "box": 6,
+   "eff": "urto",
+   "testo": "L'auto con più segnalini Rischio urta tutte le auto adiacenti. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Rischio, tocca all'NPC più vicino alla testa. Se non è adiacente a nessuno, urta le barriere e danneggia solo sé stessa.\nOgni auto coinvolta riceve 1 segnalino Carrozzeria e perde tutti i Rischio.\nGli NPC coinvolti si ritirano.",
+   "img": "gp/e15.webp"
+  },
+  {
+   "id": 16,
+   "en": "Wheel Rub",
+   "nome": "Ruote a contatto",
+   "bandiera": "verde",
+   "box": 7,
+   "eff": "ruote",
+   "testo": "L'auto con più segnalini Rischio struscia le ruote con tutte le auto adiacenti. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Rischio, tocca all'NPC più vicino alla testa e adiacente a un'altra auto.\nOgni auto coinvolta riceve 1 segnalino Gomme e perde tutti i Rischio.\nGli NPC coinvolti vanno ai box (4 caselle).",
+   "img": "gp/e16.webp"
+  },
+  {
+   "id": 17,
+   "en": "Collision",
+   "nome": "Collisione",
+   "bandiera": "doppia gialla",
+   "box": -1,
+   "eff": "collisione",
+   "testo": "L'auto con più segnalini Rischio adiacente ad almeno un'altra auto la tampona, insieme a tutte le auto adiacenti. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Rischio, tocca all'NPC più vicino alla testa e adiacente a un'altra auto. Ogni squadra ha al massimo un'auto coinvolta: se ne avesse di più, sceglie il proprietario.\nTutte le auto coinvolte ricevono 1 segnalino Carrozzeria e perdono i Rischio.",
+   "img": "gp/e17.webp"
+  },
+  {
+   "id": 18,
+   "en": "Wing Damage",
+   "nome": "Alettone danneggiato",
+   "bandiera": "verde",
+   "box": 9,
+   "eff": "alettone",
+   "testo": "L'auto con più segnalini Rischio rompe l'alettone. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Rischio, tocca all'NPC più vicino alla testa.\nToglile tutti i segnalini Rischio e dalle un segnalino Alettone.\nSe è un NPC, va ai box (10 caselle).",
+   "img": "gp/e18.webp"
+  },
+  {
+   "id": 19,
+   "en": "Transmission Problems",
+   "nome": "Problemi al cambio",
+   "bandiera": "verde",
+   "box": 0,
+   "eff": "prob_cambio",
+   "testo": "L'auto con più segnalini Cambio ne riceve un altro. In caso di parità lo ricevono tutte le auto pari. Se nessuna Auto Giocatore ha segnalini Cambio, tocca all'NPC più vicino alla testa.\nSe è un NPC, va ai box (15 caselle).",
+   "img": "gp/e19.webp"
+  },
+  {
+   "id": 20,
+   "en": "Gear Box Failure",
+   "nome": "Rottura del cambio",
+   "bandiera": "nera",
+   "box": 1,
+   "eff": "rottura_cambio",
+   "testo": "L'auto con più segnalini Cambio rompe il cambio e si ritira dalla gara. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Cambio, tocca all'NPC più vicino alla testa.\nSe è un NPC, si ritira.",
+   "img": "gp/e20.webp"
+  },
+  {
+   "id": 21,
+   "en": "Engine Problems",
+   "nome": "Problemi al motore",
+   "bandiera": "verde",
+   "box": 3,
+   "eff": "prob_motore",
+   "testo": "L'auto con più segnalini Motore ne riceve un altro. In caso di parità lo ricevono tutte le auto pari. Se nessuna Auto Giocatore ha segnalini Motore, tocca all'NPC più vicino alla testa.\nSe è un NPC, va ai box (15 caselle).",
+   "img": "gp/e21.webp"
+  },
+  {
+   "id": 22,
+   "en": "Blown Engine",
+   "nome": "Motore rotto",
+   "bandiera": "nera",
+   "box": 6,
+   "eff": "rottura_motore",
+   "testo": "L'auto con più segnalini Motore rompe il motore e si ritira dalla gara. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Motore, tocca all'NPC più vicino alla testa.\nSe è un NPC, si ritira.",
+   "img": "gp/e22.webp"
+  },
+  {
+   "id": 23,
+   "en": "Mechanical Failure",
+   "nome": "Guasto meccanico",
+   "bandiera": "neroarancio",
+   "box": 7,
+   "eff": "guasto",
+   "testo": "L'auto con più segnalini Usura (di tutti i tipi) deve fermarsi ai box in questo turno, togliere tutta l'usura e spendere il doppio del tempo previsto. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Usura, tocca all'NPC più vicino alla testa.\nSe è un NPC, va ai box (20 caselle).",
+   "img": "gp/e23.webp"
+  },
+  {
+   "id": 24,
+   "en": "Mechanical Failure",
+   "nome": "Guasto meccanico",
+   "bandiera": "neroarancio",
+   "box": 9,
+   "eff": "guasto",
+   "testo": "L'auto con più segnalini Usura (di tutti i tipi) deve fermarsi ai box in questo turno, togliere tutta l'usura e spendere il doppio del tempo previsto. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Usura, tocca all'NPC più vicino alla testa.\nSe è un NPC, va ai box (20 caselle).",
+   "img": "gp/e24.webp"
+  },
+  {
+   "id": 25,
+   "en": "Drive-Through Penalty",
+   "nome": "Drive-through",
+   "bandiera": "verde",
+   "box": 0,
+   "eff": "drive",
+   "testo": "L'auto con più segnalini Rischio commette un'infrazione. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Rischio, tocca all'NPC più vicino alla testa.\nToglile tutti i segnalini Rischio: deve passare dai box in questo turno senza arretrare, ma non può togliere usura né cambiare le gomme.",
+   "img": "gp/e25.webp"
+  },
+  {
+   "id": 26,
+   "en": "Stop & Go Penalty",
+   "nome": "Stop & Go",
+   "bandiera": "verde",
+   "box": 1,
+   "eff": "stopgo",
+   "testo": "L'auto con più segnalini Rischio commette un'infrazione. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Rischio, tocca all'NPC più vicino alla testa.\nToglile tutti i segnalini Rischio: deve fermarsi ai box in questo turno e arretrare di 4 caselle, senza togliere usura né cambiare le gomme.",
+   "img": "gp/e26.webp"
+  },
+  {
+   "id": 27,
+   "en": "Serious Crash",
+   "nome": "Incidente grave",
+   "bandiera": "rossa",
+   "box": -2,
+   "eff": "incidente",
+   "testo": "L'auto con più segnalini Rischio adiacente ad almeno un'altra auto provoca un incidente con tutte le auto adiacenti. Se c'è parità, sorteggio della squadra. Se nessuna Auto Giocatore ha segnalini Rischio, tocca all'NPC più vicino alla testa e adiacente a un'altra auto.\nOgni squadra ha al massimo un'auto coinvolta. Le auto coinvolte ricevono 3 segnalini Carrozzeria e perdono i Rischio. Gli NPC coinvolti si ritirano.",
+   "img": "gp/e27.webp"
+  },
+  {
+   "id": 28,
+   "en": "Suspension Difficulties",
+   "nome": "Sospensioni in crisi",
+   "bandiera": "verde",
+   "box": 3,
+   "eff": "sosp_diff",
+   "testo": "Ogni giocatore deve dare 1 segnalino Sospensioni a una delle sue auto in pista.",
+   "img": "gp/e28.webp"
+  },
+  {
+   "id": 29,
+   "en": "Suspension Difficulties",
+   "nome": "Sospensioni in crisi",
+   "bandiera": "verde",
+   "box": 6,
+   "eff": "sosp_diff",
+   "testo": "Ogni giocatore deve dare 1 segnalino Sospensioni a una delle sue auto in pista.",
+   "img": "gp/e29.webp"
+  },
+  {
+   "id": 30,
+   "en": "Tire Wear",
+   "nome": "Usura delle gomme",
+   "bandiera": "verde",
+   "box": 7,
+   "eff": "usura_gomme",
+   "testo": "Ogni giocatore deve dare 1 segnalino Gomme a una delle sue auto in pista.",
+   "img": "gp/e30.webp"
+  },
+  {
+   "id": 31,
+   "en": "Tire Wear",
+   "nome": "Usura delle gomme",
+   "bandiera": "verde",
+   "box": 9,
+   "eff": "usura_gomme",
+   "testo": "Ogni giocatore deve dare 1 segnalino Gomme a una delle sue auto in pista.",
+   "img": "gp/e31.webp"
+  },
+  {
+   "id": 32,
+   "en": "Tire Wear",
+   "nome": "Usura delle gomme",
+   "bandiera": "verde",
+   "box": 0,
+   "eff": "usura_gomme",
+   "testo": "Ogni giocatore deve dare 1 segnalino Gomme a una delle sue auto in pista.",
+   "img": "gp/e32.webp"
+  },
+  {
+   "id": 1,
+   "en": "Weather Change",
+   "nome": "Cambio meteo",
+   "bandiera": "verde",
+   "box": 1,
+   "eff": "meteo",
+   "testo": "Gira il segnalino Meteo sull'altro lato. Si applica alle auto secondo le gomme montate.\nGomme rosse: Se la pista diventa «Bagnata», ogni auto che non va ai box a montare gomme da bagnato prende 2 segnalini Rischio.\nGomme bianche: Se la pista diventa «Bagnata», ogni auto che non va ai box a montare gomme da bagnato prende 1 segnalino Rischio.\nGomme blu: Se la pista diventa «Asciutta», ogni auto che non toglie le gomme da bagnato prende 1 segnalino Gomme.",
+   "img": "gp/e01.webp"
+  },
+  {
+   "id": 2,
+   "en": "Weather Change",
+   "nome": "Cambio meteo",
+   "bandiera": "verde",
+   "box": 3,
+   "eff": "meteo",
+   "testo": "Gira il segnalino Meteo sull'altro lato. Si applica alle auto secondo le gomme montate.\nGomme rosse: Se la pista diventa «Bagnata», ogni auto che non va ai box a montare gomme da bagnato prende 2 segnalini Rischio.\nGomme bianche: Se la pista diventa «Bagnata», ogni auto che non va ai box a montare gomme da bagnato prende 1 segnalino Rischio.\nGomme blu: Se la pista diventa «Asciutta», ogni auto che non toglie le gomme da bagnato prende 1 segnalino Gomme.",
+   "img": "gp/e02.webp"
+  },
+  {
+   "id": 3,
+   "en": "Tire Limits",
+   "nome": "Limiti delle gomme",
+   "bandiera": "verde",
+   "box": 6,
+   "eff": "limiti",
+   "testo": "Gomme rosse: Ogni auto con gomme rosse prende 1 segnalino Gomme.\nGomme bianche: Nessun effetto.\nGomme blu: Se è asciutto, ogni auto con gomme blu prende 1 segnalino Gomme.",
+   "img": "gp/e03.webp"
+  },
+  {
+   "id": 4,
+   "en": "Tire Limits",
+   "nome": "Limiti delle gomme",
+   "bandiera": "verde",
+   "box": 7,
+   "eff": "limiti",
+   "testo": "Gomme rosse: Ogni auto con gomme rosse prende 1 segnalino Gomme.\nGomme bianche: Nessun effetto.\nGomme blu: Se è asciutto, ogni auto con gomme blu prende 1 segnalino Gomme.",
+   "img": "gp/e04.webp"
+  },
+  {
+   "id": 5,
+   "en": "Tire Test",
+   "nome": "Prova delle gomme",
+   "bandiera": "verde",
+   "box": 9,
+   "eff": "prova",
+   "testo": "Gomme rosse: Se piove, prende 2 segnalini Rischio e 1 segnalino Gomme.\nGomme bianche: Se piove, prende 1 segnalino Rischio e 1 segnalino Gomme.\nGomme blu: Se è asciutto, prende 2 segnalini Gomme.",
+   "img": "gp/e05.webp"
+  },
+  {
+   "id": 6,
+   "en": "Tire Test",
+   "nome": "Prova delle gomme",
+   "bandiera": "verde",
+   "box": 0,
+   "eff": "prova",
+   "testo": "Gomme rosse: Se piove, prende 2 segnalini Rischio e 1 segnalino Gomme.\nGomme bianche: Se piove, prende 1 segnalino Rischio e 1 segnalino Gomme.\nGomme blu: Se è asciutto, prende 2 segnalini Gomme.",
+   "img": "gp/e06.webp"
+  },
+  {
+   "id": 7,
+   "en": "Suspension Stress",
+   "nome": "Sospensioni sotto sforzo",
+   "bandiera": "verde",
+   "box": 1,
+   "eff": "sosp_stress",
+   "testo": "Ogni auto con un segnalino Sospensioni blu ne riceve un altro.",
+   "img": "gp/e07.webp"
+  },
+  {
+   "id": 8,
+   "en": "NPC Retirement",
+   "nome": "Ritiro di un NPC",
+   "bandiera": "verde",
+   "box": 3,
+   "eff": "ritiro_npc",
+   "testo": "Un NPC si ritira dalla gara. Gira la prossima carta Evento e guarda il numero dei box in basso: si ritira l'NPC con quella cifra finale più vicino alla testa. Se nessuna auto corrisponde, continua a pescare finché trovi un NPC in gara.",
+   "img": "gp/e08.webp"
+  }
+ ],
+ "ta_corsa": [
+  {
+   "id": 1,
+   "en": "Rubbin' is Racin'",
+   "nome": "Sportellate",
+   "vel": 4,
+   "box": 3,
+   "mov": "scia",
+   "usura": [],
+   "spec": "weave",
+   "testo": "Ogni spostamento laterale è gratuito, anche se per entrare nella casella sposta lateralmente un'altra auto.",
+   "barra": [
+    "redfury",
+    "oracle",
+    "howitzer",
+    "princess",
+    "pockets",
+    "stubbs",
+    "kymos"
+   ],
+   "img": "ta/c01.webp"
+  },
+  {
+   "id": 2,
+   "en": "Rubbin' is Racin'",
+   "nome": "Sportellate",
+   "vel": 4,
+   "box": 3,
+   "mov": "scia",
+   "usura": [],
+   "spec": "weave",
+   "testo": "Ogni spostamento laterale è gratuito, anche se per entrare nella casella sposta lateralmente un'altra auto.",
+   "barra": [
+    "oracle",
+    "redfury",
+    "kymos",
+    "stubbs",
+    "pockets",
+    "princess",
+    "howitzer"
+   ],
+   "img": "ta/c02.webp"
+  },
+  {
+   "id": 3,
+   "en": "Rubbin' is Racin'",
+   "nome": "Sportellate",
+   "vel": 4,
+   "box": 3,
+   "mov": "scia",
+   "usura": [],
+   "spec": "weave",
+   "testo": "Ogni spostamento laterale è gratuito, anche se per entrare nella casella sposta lateralmente un'altra auto.",
+   "barra": [
+    "kymos",
+    "pockets",
+    "howitzer",
+    "redfury",
+    "stubbs",
+    "princess",
+    "oracle"
+   ],
+   "img": "ta/c03.webp"
+  },
+  {
+   "id": 4,
+   "en": "Teamwork",
+   "nome": "Gioco di squadra",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "team",
+   "testo": "Mossa l'auto attiva, muovi una seconda auto della tua squadra di 3 caselle: riceve tutti e 3 i PM qualunque sia la sua usura. Entrambe usano il movimento in scia. La seconda auto può essere una che ha già mosso.",
+   "barra": [
+    "kymos",
+    "redfury",
+    "oracle",
+    "howitzer",
+    "princess",
+    "pockets",
+    "stubbs"
+   ],
+   "img": "ta/c04.webp"
+  },
+  {
+   "id": 5,
+   "en": "Teamwork",
+   "nome": "Gioco di squadra",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "team",
+   "testo": "Mossa l'auto attiva, muovi una seconda auto della tua squadra di 3 caselle: riceve tutti e 3 i PM qualunque sia la sua usura. Entrambe usano il movimento in scia. La seconda auto può essere una che ha già mosso.",
+   "barra": [
+    "howitzer",
+    "oracle",
+    "redfury",
+    "kymos",
+    "stubbs",
+    "pockets",
+    "princess"
+   ],
+   "img": "ta/c05.webp"
+  },
+  {
+   "id": 6,
+   "en": "Teamwork",
+   "nome": "Gioco di squadra",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "team",
+   "testo": "Mossa l'auto attiva, muovi una seconda auto della tua squadra di 3 caselle: riceve tutti e 3 i PM qualunque sia la sua usura. Entrambe usano il movimento in scia. La seconda auto può essere una che ha già mosso.",
+   "barra": [
+    "oracle",
+    "kymos",
+    "pockets",
+    "howitzer",
+    "redfury",
+    "stubbs",
+    "princess"
+   ],
+   "img": "ta/c06.webp"
+  },
+  {
+   "id": 7,
+   "en": "Riding the Draft",
+   "nome": "In scia",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "stubbs",
+    "kymos",
+    "redfury",
+    "oracle",
+    "howitzer",
+    "princess",
+    "pockets"
+   ],
+   "img": "ta/c07.webp"
+  },
+  {
+   "id": 8,
+   "en": "Riding the Draft",
+   "nome": "In scia",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "princess",
+    "howitzer",
+    "oracle",
+    "redfury",
+    "kymos",
+    "stubbs",
+    "pockets"
+   ],
+   "img": "ta/c08.webp"
+  },
+  {
+   "id": 9,
+   "en": "Riding the Draft",
+   "nome": "In scia",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "princess",
+    "oracle",
+    "kymos",
+    "pockets",
+    "howitzer",
+    "redfury",
+    "stubbs"
+   ],
+   "img": "ta/c09.webp"
+  },
+  {
+   "id": 10,
+   "en": "Riding the Draft",
+   "nome": "In scia",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "pockets",
+    "oracle",
+    "stubbs",
+    "howitzer",
+    "kymos",
+    "princess",
+    "redfury"
+   ],
+   "img": "ta/c10.webp"
+  },
+  {
+   "id": 11,
+   "en": "Riding the Draft",
+   "nome": "In scia",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "howitzer",
+    "stubbs",
+    "oracle",
+    "pockets",
+    "redfury",
+    "princess",
+    "kymos"
+   ],
+   "img": "ta/c11.webp"
+  },
+  {
+   "id": 12,
+   "en": "Riding the Draft",
+   "nome": "In scia",
+   "vel": 4,
+   "box": 2,
+   "mov": "scia",
+   "usura": [],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "kymos",
+    "oracle",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "redfury",
+    "pockets"
+   ],
+   "img": "ta/c12.webp"
+  },
+  {
+   "id": 13,
+   "en": "Clean Air",
+   "nome": "Aria pulita",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "clean",
+   "testo": "Se dopo il movimento da 4 l'auto attiva è sola nel suo settore e non è in testa alla gara, può avanzare di quanti settori vuole senza entrare nel settore di un'auto in pista. Si mette in qualsiasi corsia.",
+   "barra": [
+    "pockets",
+    "stubbs",
+    "kymos",
+    "redfury",
+    "oracle",
+    "howitzer",
+    "princess"
+   ],
+   "img": "ta/c13.webp"
+  },
+  {
+   "id": 14,
+   "en": "Clean Air",
+   "nome": "Aria pulita",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "clean",
+   "testo": "Se dopo il movimento da 4 l'auto attiva è sola nel suo settore e non è in testa alla gara, può avanzare di quanti settori vuole senza entrare nel settore di un'auto in pista. Si mette in qualsiasi corsia.",
+   "barra": [
+    "pockets",
+    "princess",
+    "howitzer",
+    "oracle",
+    "redfury",
+    "kymos",
+    "stubbs"
+   ],
+   "img": "ta/c14.webp"
+  },
+  {
+   "id": 15,
+   "en": "Clean Air",
+   "nome": "Aria pulita",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "clean",
+   "testo": "Se dopo il movimento da 4 l'auto attiva è sola nel suo settore e non è in testa alla gara, può avanzare di quanti settori vuole senza entrare nel settore di un'auto in pista. Si mette in qualsiasi corsia.",
+   "barra": [
+    "redfury",
+    "howitzer",
+    "pockets",
+    "kymos",
+    "oracle",
+    "princess",
+    "stubbs"
+   ],
+   "img": "ta/c15.webp"
+  },
+  {
+   "id": 16,
+   "en": "Working the Pack",
+   "nome": "Nel gruppo",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "swap",
+   "testo": "L'auto attiva può scambiarsi di posto con l'auto subito davanti, al costo di 1 PM. Può superare così più auto nello stesso turno.",
+   "barra": [
+    "princess",
+    "pockets",
+    "stubbs",
+    "kymos",
+    "redfury",
+    "oracle",
+    "howitzer"
+   ],
+   "img": "ta/c16.webp"
+  },
+  {
+   "id": 17,
+   "en": "Working the Pack",
+   "nome": "Nel gruppo",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "swap",
+   "testo": "L'auto attiva può scambiarsi di posto con l'auto subito davanti, al costo di 1 PM. Può superare così più auto nello stesso turno.",
+   "barra": [
+    "stubbs",
+    "pockets",
+    "princess",
+    "howitzer",
+    "oracle",
+    "redfury",
+    "kymos"
+   ],
+   "img": "ta/c17.webp"
+  },
+  {
+   "id": 18,
+   "en": "Working the Pack",
+   "nome": "Nel gruppo",
+   "vel": 4,
+   "box": 2,
+   "mov": "solo",
+   "usura": [],
+   "spec": "swap",
+   "testo": "L'auto attiva può scambiarsi di posto con l'auto subito davanti, al costo di 1 PM. Può superare così più auto nello stesso turno.",
+   "barra": [
+    "stubbs",
+    "redfury",
+    "howitzer",
+    "pockets",
+    "kymos",
+    "oracle",
+    "princess"
+   ],
+   "img": "ta/c18.webp"
+  },
+  {
+   "id": 19,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "howitzer",
+    "princess",
+    "pockets",
+    "stubbs",
+    "kymos",
+    "redfury",
+    "oracle"
+   ],
+   "img": "ta/c19.webp"
+  },
+  {
+   "id": 20,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "stubbs",
+    "princess",
+    "oracle",
+    "kymos",
+    "pockets",
+    "howitzer",
+    "redfury"
+   ],
+   "img": "ta/c20.webp"
+  },
+  {
+   "id": 21,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "princess",
+    "stubbs",
+    "redfury",
+    "howitzer",
+    "pockets",
+    "kymos",
+    "oracle"
+   ],
+   "img": "ta/c21.webp"
+  },
+  {
+   "id": 22,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "kymos",
+    "princess",
+    "redfury",
+    "pockets",
+    "oracle",
+    "stubbs",
+    "howitzer"
+   ],
+   "img": "ta/c22.webp"
+  },
+  {
+   "id": 23,
+   "en": "Chasing the Race",
+   "nome": "Inseguire la gara",
+   "vel": 5,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "nolat",
+   "testo": "L'auto attiva non può fare spostamenti laterali.",
+   "barra": [
+    "redfury",
+    "princess",
+    "kymos",
+    "howitzer",
+    "stubbs",
+    "oracle",
+    "pockets"
+   ],
+   "img": "ta/c23.webp"
+  },
+  {
+   "id": 24,
+   "en": "Oversteer",
+   "nome": "Sovrasterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "over",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso la banchina. Se quella casella non è libera o è la banchina, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "barra": [
+    "oracle",
+    "howitzer",
+    "princess",
+    "pockets",
+    "stubbs",
+    "kymos",
+    "redfury"
+   ],
+   "img": "ta/c24.webp"
+  },
+  {
+   "id": 25,
+   "en": "Oversteer",
+   "nome": "Sovrasterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "over",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso la banchina. Se quella casella non è libera o è la banchina, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "barra": [
+    "redfury",
+    "stubbs",
+    "princess",
+    "oracle",
+    "kymos",
+    "pockets",
+    "howitzer"
+   ],
+   "img": "ta/c25.webp"
+  },
+  {
+   "id": 26,
+   "en": "Oversteer",
+   "nome": "Sovrasterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "over",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso la banchina. Se quella casella non è libera o è la banchina, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "barra": [
+    "oracle",
+    "princess",
+    "stubbs",
+    "redfury",
+    "howitzer",
+    "pockets",
+    "kymos"
+   ],
+   "img": "ta/c26.webp"
+  },
+  {
+   "id": 27,
+   "en": "Oversteer",
+   "nome": "Sovrasterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "over",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso la banchina. Se quella casella non è libera o è la banchina, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "barra": [
+    "howitzer",
+    "kymos",
+    "princess",
+    "redfury",
+    "pockets",
+    "oracle",
+    "stubbs"
+   ],
+   "img": "ta/c27.webp"
+  },
+  {
+   "id": 28,
+   "en": "Making a Move",
+   "nome": "Tentare l'attacco",
+   "vel": 6,
+   "box": 2,
+   "mov": "testa",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "howitzer",
+    "pockets",
+    "kymos",
+    "oracle",
+    "princess",
+    "stubbs",
+    "redfury"
+   ],
+   "img": "ta/c28.webp"
+  },
+  {
+   "id": 29,
+   "en": "Making a Move",
+   "nome": "Tentare l'attacco",
+   "vel": 6,
+   "box": 2,
+   "mov": "testa",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "oracle",
+    "pockets",
+    "redfury",
+    "princess",
+    "kymos",
+    "howitzer",
+    "stubbs"
+   ],
+   "img": "ta/c29.webp"
+  },
+  {
+   "id": 30,
+   "en": "Making a Move",
+   "nome": "Tentare l'attacco",
+   "vel": 6,
+   "box": 2,
+   "mov": "testa",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "stubbs",
+    "howitzer",
+    "princess",
+    "redfury",
+    "pockets",
+    "kymos",
+    "oracle"
+   ],
+   "img": "ta/c30.webp"
+  },
+  {
+   "id": 31,
+   "en": "Making a Move",
+   "nome": "Tentare l'attacco",
+   "vel": 6,
+   "box": 2,
+   "mov": "testa",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "stubbs",
+    "oracle",
+    "kymos",
+    "pockets",
+    "redfury",
+    "princess",
+    "howitzer"
+   ],
+   "img": "ta/c31.webp"
+  },
+  {
+   "id": 32,
+   "en": "Making a Move",
+   "nome": "Tentare l'attacco",
+   "vel": 6,
+   "box": 2,
+   "mov": "testa",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "pockets",
+    "kymos",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "redfury",
+    "oracle"
+   ],
+   "img": "ta/c32.webp"
+  },
+  {
+   "id": 33,
+   "en": "Watch the Gauge",
+   "nome": "Occhio al serbatoio",
+   "vel": 6,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "redfury",
+    "kymos",
+    "stubbs",
+    "pockets",
+    "princess",
+    "howitzer",
+    "oracle"
+   ],
+   "img": "ta/c33.webp"
+  },
+  {
+   "id": 34,
+   "en": "Watch the Gauge",
+   "nome": "Occhio al serbatoio",
+   "vel": 6,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "pockets",
+    "howitzer",
+    "redfury",
+    "stubbs",
+    "princess",
+    "oracle",
+    "kymos"
+   ],
+   "img": "ta/c34.webp"
+  },
+  {
+   "id": 35,
+   "en": "Watch the Gauge",
+   "nome": "Occhio al serbatoio",
+   "vel": 6,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "pockets",
+    "kymos",
+    "oracle",
+    "princess",
+    "stubbs",
+    "redfury",
+    "howitzer"
+   ],
+   "img": "ta/c35.webp"
+  },
+  {
+   "id": 36,
+   "en": "Watch the Gauge",
+   "nome": "Occhio al serbatoio",
+   "vel": 6,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "pockets",
+    "redfury",
+    "princess",
+    "kymos",
+    "howitzer",
+    "stubbs",
+    "oracle"
+   ],
+   "img": "ta/c36.webp"
+  },
+  {
+   "id": 37,
+   "en": "Watch the Gauge",
+   "nome": "Occhio al serbatoio",
+   "vel": 6,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "howitzer",
+    "princess",
+    "redfury",
+    "pockets",
+    "kymos",
+    "oracle",
+    "stubbs"
+   ],
+   "img": "ta/c37.webp"
+  },
+  {
+   "id": 38,
+   "en": "Watch the Gauge",
+   "nome": "Occhio al serbatoio",
+   "vel": 6,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "oracle",
+    "kymos",
+    "pockets",
+    "redfury",
+    "princess",
+    "howitzer",
+    "stubbs"
+   ],
+   "img": "ta/c38.webp"
+  },
+  {
+   "id": 39,
+   "en": "Watch the Gauge",
+   "nome": "Occhio al serbatoio",
+   "vel": 6,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "redfury",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "kymos",
+    "pockets",
+    "oracle"
+   ],
+   "img": "ta/c39.webp"
+  },
+  {
+   "id": 40,
+   "en": "Watch the Gauge",
+   "nome": "Occhio al serbatoio",
+   "vel": 6,
+   "box": 2,
+   "mov": "scia",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "stubbs",
+    "howitzer",
+    "princess",
+    "pockets",
+    "oracle",
+    "kymos",
+    "redfury"
+   ],
+   "img": "ta/c40.webp"
+  },
+  {
+   "id": 41,
+   "en": "Staying with the Pack",
+   "nome": "Restare nel gruppo",
+   "vel": 6,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "oracle",
+    "stubbs",
+    "howitzer",
+    "kymos",
+    "princess",
+    "redfury",
+    "pockets"
+   ],
+   "img": "ta/c41.webp"
+  },
+  {
+   "id": 42,
+   "en": "Staying with the Pack",
+   "nome": "Restare nel gruppo",
+   "vel": 6,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "stubbs",
+    "oracle",
+    "pockets",
+    "redfury",
+    "princess",
+    "kymos",
+    "howitzer"
+   ],
+   "img": "ta/c42.webp"
+  },
+  {
+   "id": 43,
+   "en": "Staying with the Pack",
+   "nome": "Restare nel gruppo",
+   "vel": 6,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "oracle",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "redfury",
+    "pockets",
+    "kymos"
+   ],
+   "img": "ta/c43.webp"
+  },
+  {
+   "id": 44,
+   "en": "Staying with the Pack",
+   "nome": "Restare nel gruppo",
+   "vel": 6,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "howitzer",
+    "stubbs",
+    "oracle",
+    "kymos",
+    "pockets",
+    "redfury",
+    "princess"
+   ],
+   "img": "ta/c44.webp"
+  },
+  {
+   "id": 45,
+   "en": "Staying with the Pack",
+   "nome": "Restare nel gruppo",
+   "vel": 6,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "oracle",
+    "pockets",
+    "kymos",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "redfury"
+   ],
+   "img": "ta/c45.webp"
+  },
+  {
+   "id": 46,
+   "en": "Dirty Air",
+   "nome": "Aria sporca",
+   "vel": 6,
+   "box": 2,
+   "mov": "solo",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "redfury",
+    "pockets",
+    "oracle",
+    "stubbs",
+    "howitzer",
+    "kymos",
+    "princess"
+   ],
+   "img": "ta/c46.webp"
+  },
+  {
+   "id": 47,
+   "en": "Dirty Air",
+   "nome": "Aria sporca",
+   "vel": 6,
+   "box": 2,
+   "mov": "solo",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "kymos",
+    "howitzer",
+    "stubbs",
+    "oracle",
+    "pockets",
+    "redfury",
+    "princess"
+   ],
+   "img": "ta/c47.webp"
+  },
+  {
+   "id": 48,
+   "en": "Dirty Air",
+   "nome": "Aria sporca",
+   "vel": 6,
+   "box": 2,
+   "mov": "solo",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "pockets",
+    "kymos",
+    "oracle",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "redfury"
+   ],
+   "img": "ta/c48.webp"
+  },
+  {
+   "id": 49,
+   "en": "Dirty Air",
+   "nome": "Aria sporca",
+   "vel": 6,
+   "box": 2,
+   "mov": "solo",
+   "usura": [
+    "benzina"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "pockets",
+    "oracle",
+    "redfury",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "kymos"
+   ],
+   "img": "ta/c49.webp"
+  },
+  {
+   "id": 50,
+   "en": "Set the Pace",
+   "nome": "Detta il ritmo",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "redfury",
+    "pockets",
+    "kymos",
+    "oracle",
+    "stubbs",
+    "howitzer",
+    "princess"
+   ],
+   "img": "ta/c50.webp"
+  },
+  {
+   "id": 51,
+   "en": "Set the Pace",
+   "nome": "Detta il ritmo",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "stubbs",
+    "redfury",
+    "oracle",
+    "pockets",
+    "kymos",
+    "princess",
+    "howitzer"
+   ],
+   "img": "ta/c51.webp"
+  },
+  {
+   "id": 52,
+   "en": "Set the Pace",
+   "nome": "Detta il ritmo",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "pockets",
+    "oracle",
+    "kymos",
+    "redfury",
+    "stubbs",
+    "howitzer",
+    "princess"
+   ],
+   "img": "ta/c52.webp"
+  },
+  {
+   "id": 53,
+   "en": "Top Gear",
+   "nome": "Marcia alta",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "redfury",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "pockets",
+    "oracle",
+    "kymos"
+   ],
+   "img": "ta/c53.webp"
+  },
+  {
+   "id": 54,
+   "en": "Top Gear",
+   "nome": "Marcia alta",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "pockets",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "redfury",
+    "kymos",
+    "oracle"
+   ],
+   "img": "ta/c54.webp"
+  },
+  {
+   "id": 55,
+   "en": "Top Gear",
+   "nome": "Marcia alta",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "cambio"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "oracle",
+    "pockets",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "redfury",
+    "kymos"
+   ],
+   "img": "ta/c55.webp"
+  },
+  {
+   "id": 56,
+   "en": "Follow the Leader",
+   "nome": "Segui il leader",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "princess",
+    "redfury",
+    "pockets",
+    "kymos",
+    "oracle",
+    "stubbs",
+    "howitzer"
+   ],
+   "img": "ta/c56.webp"
+  },
+  {
+   "id": 57,
+   "en": "Follow the Leader",
+   "nome": "Segui il leader",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "howitzer",
+    "stubbs",
+    "redfury",
+    "oracle",
+    "pockets",
+    "kymos",
+    "princess"
+   ],
+   "img": "ta/c57.webp"
+  },
+  {
+   "id": 58,
+   "en": "Follow the Leader",
+   "nome": "Segui il leader",
+   "vel": 8,
+   "box": 4,
+   "mov": "testa",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "princess",
+    "pockets",
+    "oracle",
+    "kymos",
+    "redfury",
+    "stubbs",
+    "howitzer"
+   ],
+   "img": "ta/c58.webp"
+  },
+  {
+   "id": 59,
+   "en": "Floor It",
+   "nome": "Tutto giù",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "kymos",
+    "redfury",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "pockets",
+    "oracle"
+   ],
+   "img": "ta/c59.webp"
+  },
+  {
+   "id": 60,
+   "en": "Floor It",
+   "nome": "Tutto giù",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "kymos",
+    "oracle",
+    "pockets",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "redfury"
+   ],
+   "img": "ta/c60.webp"
+  },
+  {
+   "id": 61,
+   "en": "Floor It",
+   "nome": "Tutto giù",
+   "vel": 8,
+   "box": 4,
+   "mov": "solo",
+   "usura": [
+    "motore"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "redfury",
+    "kymos",
+    "oracle",
+    "pockets",
+    "princess",
+    "howitzer",
+    "stubbs"
+   ],
+   "img": "ta/c61.webp"
+  },
+  {
+   "id": 62,
+   "en": "Fast Pace",
+   "nome": "Ritmo veloce",
+   "vel": 7,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "oracle",
+    "redfury",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "kymos",
+    "pockets"
+   ],
+   "img": "ta/c62.webp"
+  },
+  {
+   "id": 63,
+   "en": "Fast Pace",
+   "nome": "Ritmo veloce",
+   "vel": 7,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "redfury",
+    "oracle",
+    "pockets",
+    "kymos",
+    "princess",
+    "howitzer",
+    "stubbs"
+   ],
+   "img": "ta/c63.webp"
+  },
+  {
+   "id": 64,
+   "en": "Fast Pace",
+   "nome": "Ritmo veloce",
+   "vel": 7,
+   "box": 3,
+   "mov": "insegui",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "oracle",
+    "kymos",
+    "redfury",
+    "stubbs",
+    "howitzer",
+    "princess",
+    "pockets"
+   ],
+   "img": "ta/c64.webp"
+  },
+  {
+   "id": 65,
+   "en": "Charge",
+   "nome": "Carica",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "redfury",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "oracle",
+    "kymos",
+    "pockets"
+   ],
+   "img": "ta/c65.webp"
+  },
+  {
+   "id": 66,
+   "en": "Charge",
+   "nome": "Carica",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "princess",
+    "kymos",
+    "pockets",
+    "oracle",
+    "redfury",
+    "stubbs",
+    "howitzer"
+   ],
+   "img": "ta/c66.webp"
+  },
+  {
+   "id": 67,
+   "en": "Charge",
+   "nome": "Carica",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "princess",
+    "howitzer",
+    "stubbs",
+    "redfury",
+    "oracle",
+    "pockets",
+    "kymos"
+   ],
+   "img": "ta/c67.webp"
+  },
+  {
+   "id": 68,
+   "en": "Charge",
+   "nome": "Carica",
+   "vel": 7,
+   "box": 3,
+   "mov": "solo",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "stubbs",
+    "redfury",
+    "kymos",
+    "oracle",
+    "pockets",
+    "princess",
+    "howitzer"
+   ],
+   "img": "ta/c68.webp"
+  },
+  {
+   "id": 69,
+   "en": "Slingshot",
+   "nome": "Fionda",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "Una volta per turno l'auto attiva può avanzare in diagonale in una casella vuota, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "barra": [
+    "pockets",
+    "redfury",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "oracle",
+    "kymos"
+   ],
+   "img": "ta/c69.webp"
+  },
+  {
+   "id": 70,
+   "en": "Slingshot",
+   "nome": "Fionda",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "Una volta per turno l'auto attiva può avanzare in diagonale in una casella vuota, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "barra": [
+    "howitzer",
+    "princess",
+    "kymos",
+    "pockets",
+    "oracle",
+    "redfury",
+    "stubbs"
+   ],
+   "img": "ta/c70.webp"
+  },
+  {
+   "id": 71,
+   "en": "Slingshot",
+   "nome": "Fionda",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "Una volta per turno l'auto attiva può avanzare in diagonale in una casella vuota, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "barra": [
+    "kymos",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "redfury",
+    "oracle",
+    "pockets"
+   ],
+   "img": "ta/c71.webp"
+  },
+  {
+   "id": 72,
+   "en": "Slingshot",
+   "nome": "Fionda",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "diag",
+   "testo": "Una volta per turno l'auto attiva può avanzare in diagonale in una casella vuota, in qualsiasi momento del movimento.\nTutte le auto che seguono l'auto di testa fanno lo stesso movimento diagonale.",
+   "barra": [
+    "howitzer",
+    "stubbs",
+    "redfury",
+    "kymos",
+    "oracle",
+    "pockets",
+    "princess"
+   ],
+   "img": "ta/c72.webp"
+  },
+  {
+   "id": 73,
+   "en": "Out in Front",
+   "nome": "Davanti a tutti",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "kymos",
+    "pockets",
+    "redfury",
+    "princess",
+    "howitzer",
+    "stubbs",
+    "oracle"
+   ],
+   "img": "ta/c73.webp"
+  },
+  {
+   "id": 74,
+   "en": "Out in Front",
+   "nome": "Davanti a tutti",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "stubbs",
+    "howitzer",
+    "princess",
+    "kymos",
+    "pockets",
+    "oracle",
+    "redfury"
+   ],
+   "img": "ta/c74.webp"
+  },
+  {
+   "id": 75,
+   "en": "Out in Front",
+   "nome": "Davanti a tutti",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "howitzer",
+    "princess",
+    "pockets",
+    "oracle",
+    "kymos",
+    "redfury",
+    "stubbs"
+   ],
+   "img": "ta/c75.webp"
+  },
+  {
+   "id": 76,
+   "en": "Out in Front",
+   "nome": "Davanti a tutti",
+   "vel": 7,
+   "box": 3,
+   "mov": "testa",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "",
+   "testo": "",
+   "barra": [
+    "princess",
+    "howitzer",
+    "stubbs",
+    "redfury",
+    "kymos",
+    "oracle",
+    "pockets"
+   ],
+   "img": "ta/c76.webp"
+  },
+  {
+   "id": 77,
+   "en": "Outside Line",
+   "nome": "Linea esterna",
+   "vel": 7,
+   "box": 3,
+   "mov": "scia",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "outside",
+   "testo": "L'auto attiva può spostarsi solo verso il muro esterno o dritto. Niente spostamenti verso l'interno. Entrando o uscendo da una curva deve prendere la corsia più esterna possibile.",
+   "barra": [
+    "princess",
+    "kymos",
+    "howitzer",
+    "stubbs",
+    "oracle",
+    "pockets",
+    "redfury"
+   ],
+   "img": "ta/c77.webp"
+  },
+  {
+   "id": 78,
+   "en": "Outside Line",
+   "nome": "Linea esterna",
+   "vel": 7,
+   "box": 3,
+   "mov": "scia",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "outside",
+   "testo": "L'auto attiva può spostarsi solo verso il muro esterno o dritto. Niente spostamenti verso l'interno. Entrando o uscendo da una curva deve prendere la corsia più esterna possibile.",
+   "barra": [
+    "princess",
+    "redfury",
+    "pockets",
+    "oracle",
+    "stubbs",
+    "howitzer",
+    "kymos"
+   ],
+   "img": "ta/c78.webp"
+  },
+  {
+   "id": 79,
+   "en": "Inside Line",
+   "nome": "Linea interna",
+   "vel": 7,
+   "box": 3,
+   "mov": "scia",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "inside",
+   "testo": "L'auto attiva può spostarsi solo verso la banchina o dritto. Niente spostamenti verso l'esterno. Entrando o uscendo da una curva deve prendere la corsia più interna possibile.",
+   "barra": [
+    "princess",
+    "howitzer",
+    "stubbs",
+    "oracle",
+    "kymos",
+    "pockets",
+    "redfury"
+   ],
+   "img": "ta/c79.webp"
+  },
+  {
+   "id": 80,
+   "en": "Inside Line",
+   "nome": "Linea interna",
+   "vel": 7,
+   "box": 3,
+   "mov": "scia",
+   "usura": [
+    "gomme"
+   ],
+   "spec": "inside",
+   "testo": "L'auto attiva può spostarsi solo verso la banchina o dritto. Niente spostamenti verso l'esterno. Entrando o uscendo da una curva deve prendere la corsia più interna possibile.",
+   "barra": [
+    "kymos",
+    "pockets",
+    "oracle",
+    "redfury",
+    "stubbs",
+    "howitzer",
+    "princess"
+   ],
+   "img": "ta/c80.webp"
+  },
+  {
+   "id": 81,
+   "en": "Understeer",
+   "nome": "Sottosterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "under",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso il muro esterno. Se quella casella non è libera o è il muro esterno, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "barra": [
+    "kymos",
+    "stubbs",
+    "pockets",
+    "princess",
+    "howitzer",
+    "oracle",
+    "redfury"
+   ],
+   "img": "ta/c81.webp"
+  },
+  {
+   "id": 82,
+   "en": "Understeer",
+   "nome": "Sottosterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "under",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso il muro esterno. Se quella casella non è libera o è il muro esterno, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "barra": [
+    "howitzer",
+    "redfury",
+    "stubbs",
+    "princess",
+    "oracle",
+    "kymos",
+    "pockets"
+   ],
+   "img": "ta/c82.webp"
+  },
+  {
+   "id": 83,
+   "en": "Understeer",
+   "nome": "Sottosterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "under",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso il muro esterno. Se quella casella non è libera o è il muro esterno, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "barra": [
+    "kymos",
+    "oracle",
+    "princess",
+    "stubbs",
+    "redfury",
+    "howitzer",
+    "pockets"
+   ],
+   "img": "ta/c83.webp"
+  },
+  {
+   "id": 84,
+   "en": "Understeer",
+   "nome": "Sottosterzo",
+   "vel": 5,
+   "box": 2,
+   "mov": "insegui",
+   "usura": [
+    "sosp_t"
+   ],
+   "spec": "under",
+   "testo": "Finito il movimento deve spostarsi di una corsia verso il muro esterno. Se quella casella non è libera o è il muro esterno, non si sposta. Questo spostamento è gratuito e non consuma punti movimento.",
+   "barra": [
+    "stubbs",
+    "howitzer",
+    "kymos",
+    "princess",
+    "redfury",
+    "pockets",
+    "oracle"
+   ],
+   "img": "ta/c84.webp"
+  }
+ ],
+ "ta_eventi": [
+  {
+   "id": 0,
+   "en": "Blown Tire",
+   "nome": "Gomma esplosa",
+   "bandiera": "verde",
+   "eff": "gomma_esplosa",
+   "testo": "L'auto con più segnalini Gomme fora una gomma e deve fare una sosta ai box di 10 caselle. Se più auto sono pari, usa la Barra squadre.",
+   "img": "ta/e00.webp"
+  },
+  {
+   "id": 1,
+   "en": "Blown Tire",
+   "nome": "Gomma esplosa",
+   "bandiera": "verde",
+   "eff": "gomma_esplosa",
+   "testo": "L'auto con più segnalini Gomme fora una gomma e deve fare una sosta ai box di 10 caselle. Se più auto sono pari, usa la Barra squadre.",
+   "img": "ta/e01.webp"
+  },
+  {
+   "id": 2,
+   "en": "Blown Transmission",
+   "nome": "Cambio rotto",
+   "bandiera": "gialla",
+   "eff": "cambio_rotto",
+   "testo": "L'auto con più segnalini Cambio rompe il cambio. Se più auto sono pari, usa la Barra squadre. Bandiera gialla e ripartenza. L'auto colpita si ritira dalla gara.",
+   "img": "ta/e02.webp"
+  },
+  {
+   "id": 3,
+   "en": "Brush the Wall",
+   "nome": "Strisciata sul muro",
+   "bandiera": "gialla",
+   "eff": "muro",
+   "testo": "Un'auto adiacente al muro esterno riceve 1 segnalino Carrozzeria rosso. Se più auto sono possibili, usa la Barra squadre.",
+   "img": "ta/e03.webp"
+  },
+  {
+   "id": 4,
+   "en": "Collision",
+   "nome": "Collisione",
+   "bandiera": "gialla",
+   "eff": "collisione",
+   "testo": "Auto adiacenti si scontrano. Se più giocatori hanno auto adiacenti, la Barra squadre sceglie la squadra; quel giocatore sceglie una sua auto come origine dello scontro. Quell'auto e le auto adiacenti ricevono 2 segnalini Carrozzeria rossi; ogni giocatore ha una sola auto coinvolta. Bandiera gialla: le auto coinvolte ripartono in fondo al gruppo nel loro ordine e possono andare ai box.",
+   "img": "ta/e04.webp"
+  },
+  {
+   "id": 5,
+   "en": "Debris Caution",
+   "nome": "Detriti in pista",
+   "bandiera": "gialla",
+   "eff": "detriti",
+   "testo": "Esposta la bandiera gialla: tutte le auto si rischierano per la ripartenza.",
+   "img": "ta/e05.webp"
+  },
+  {
+   "id": 6,
+   "en": "Debris Caution",
+   "nome": "Detriti in pista",
+   "bandiera": "gialla",
+   "eff": "detriti",
+   "testo": "Esposta la bandiera gialla: tutte le auto si rischierano per la ripartenza.",
+   "img": "ta/e06.webp"
+  },
+  {
+   "id": 7,
+   "en": "Engine Damage",
+   "nome": "Motore danneggiato",
+   "bandiera": "verde",
+   "eff": "motore_danno",
+   "testo": "Dai all'auto con più segnalini Motore un altro segnalino Motore. Se più auto sono pari, usa la Barra squadre. Se nessuna auto ha segnalini Motore, non succede nulla.",
+   "img": "ta/e07.webp"
+  },
+  {
+   "id": 8,
+   "en": "Front End Damage",
+   "nome": "Muso danneggiato",
+   "bandiera": "gialla",
+   "eff": "muso",
+   "testo": "Un'auto con un'altra auto subito davanti riceve 1 segnalino Carrozzeria rosso. La Barra squadre della prossima carta Corsa decide quale. Bandiera gialla e ripartenza.",
+   "img": "ta/e08.webp"
+  },
+  {
+   "id": 9,
+   "en": "Fuel Miscalculation",
+   "nome": "Errore di carburante",
+   "bandiera": "verde",
+   "eff": "benzina",
+   "testo": "L'auto con più segnalini Carburante ne riceve un altro. Se più auto sono pari, usa la Barra squadre.",
+   "img": "ta/e09.webp"
+  },
+  {
+   "id": 10,
+   "en": "Gear Box Damage",
+   "nome": "Cambio danneggiato",
+   "bandiera": "verde",
+   "eff": "cambio_danno",
+   "testo": "L'auto con più segnalini Cambio ne riceve un altro. Se più auto sono pari, usa la Barra squadre. Se nessuna auto ha segnalini Cambio, non succede nulla.",
+   "img": "ta/e10.webp"
+  },
+  {
+   "id": 11,
+   "en": "It's Getting Worse",
+   "nome": "Va sempre peggio",
+   "bandiera": "verde",
+   "eff": "peggio",
+   "testo": "L'auto con più segnalini Sospensioni (blu e gialli) riceve 1 segnalino Sospensioni blu. Se più auto sono pari, usa la Barra squadre.",
+   "img": "ta/e11.webp"
+  },
+  {
+   "id": 12,
+   "en": "Loose",
+   "nome": "Retrotreno nervoso",
+   "bandiera": "verde",
+   "eff": "sosp_perm",
+   "testo": "L'auto con più segnalini Sospensioni blu ne cambia uno con un segnalino Sospensioni giallo. Se più auto sono pari, usa la Barra squadre.",
+   "img": "ta/e12.webp"
+  },
+  {
+   "id": 13,
+   "en": "Loose",
+   "nome": "Retrotreno nervoso",
+   "bandiera": "verde",
+   "eff": "sosp_perm",
+   "testo": "L'auto con più segnalini Sospensioni blu ne cambia uno con un segnalino Sospensioni giallo. Se più auto sono pari, usa la Barra squadre.",
+   "img": "ta/e13.webp"
+  },
+  {
+   "id": 14,
+   "en": "Marbles",
+   "nome": "Gomma sull'asfalto",
+   "bandiera": "verde",
+   "eff": "marbles",
+   "testo": "L'auto in testa di ogni giocatore riceve 1 segnalino Gomme.",
+   "img": "ta/e14.webp"
+  },
+  {
+   "id": 15,
+   "en": "Marbles",
+   "nome": "Gomma sull'asfalto",
+   "bandiera": "verde",
+   "eff": "marbles",
+   "testo": "L'auto in testa di ogni giocatore riceve 1 segnalino Gomme.",
+   "img": "ta/e15.webp"
+  },
+  {
+   "id": 16,
+   "en": "Overcast",
+   "nome": "Cielo coperto",
+   "bandiera": "verde",
+   "eff": "coperto",
+   "testo": "Ogni squadra può rimettere nella scorta 1 segnalino Gomme di una sua auto, a scelta del proprietario.",
+   "img": "ta/e16.webp"
+  },
+  {
+   "id": 17,
+   "en": "Pile-Up",
+   "nome": "Carambola",
+   "bandiera": "gialla",
+   "eff": "carambola",
+   "testo": "Pesca la prossima carta e guarda la Barra squadre. La prima squadra dà 2 segnalini Carrozzeria rossi alla sua auto più avanti. La seconda dà 1 segnalino rosso alla sua prima auto dietro la prima colpita. La terza dà 1 segnalino grigio alla sua prima auto dietro la precedente, e così via finché ogni giocatore ha colpito un'auto o è stato saltato.",
+   "img": "ta/e17.webp"
+  },
+  {
+   "id": 18,
+   "en": "Rain",
+   "nome": "Pioggia",
+   "bandiera": "rossa",
+   "eff": "pioggia",
+   "testo": "La prima volta che esce, mettila accanto alla pista: la pioggia si avvicina. La seconda volta, se è stato completato almeno un giro, la gara finisce subito per pioggia.",
+   "img": "ta/e18.webp"
+  },
+  {
+   "id": 19,
+   "en": "Rain",
+   "nome": "Pioggia",
+   "bandiera": "rossa",
+   "eff": "pioggia",
+   "testo": "La prima volta che esce, mettila accanto alla pista: la pioggia si avvicina. La seconda volta, se è stato completato almeno un giro, la gara finisce subito per pioggia.",
+   "img": "ta/e19.webp"
+  },
+  {
+   "id": 20,
+   "en": "Spinout",
+   "nome": "Testacoda",
+   "bandiera": "verde",
+   "eff": "spinout",
+   "testo": "L'auto con più segnalini Gomme arretra dritta di 10 caselle e poi scende nella corsia interna. Se più auto sono pari, usa la Barra squadre. Aggiungi 1 segnalino Gomme a quell'auto.",
+   "img": "ta/e20.webp"
+  },
+  {
+   "id": 21,
+   "en": "Sun on the Track",
+   "nome": "Sole in pista",
+   "bandiera": "verde",
+   "eff": "sole",
+   "testo": "Ogni squadra deve mettere 1 segnalino Gomme su una sua auto, a scelta del proprietario.",
+   "img": "ta/e21.webp"
+  },
+  {
+   "id": 22,
+   "en": "Tight",
+   "nome": "Avantreno duro",
+   "bandiera": "verde",
+   "eff": "sosp_perm",
+   "testo": "L'auto con più segnalini Sospensioni ne cambia uno blu con un segnalino Sospensioni giallo. Se più auto sono pari, usa la Barra squadre.",
+   "img": "ta/e22.webp"
+  },
+  {
+   "id": 23,
+   "en": "Tight",
+   "nome": "Avantreno duro",
+   "bandiera": "verde",
+   "eff": "sosp_perm",
+   "testo": "L'auto con più segnalini Sospensioni ne cambia uno blu con un segnalino Sospensioni giallo. Se più auto sono pari, usa la Barra squadre.",
+   "img": "ta/e23.webp"
+  },
+  {
+   "id": 24,
+   "en": "Debris Caution",
+   "nome": "Detriti in pista",
+   "bandiera": "gialla",
+   "eff": "detriti",
+   "testo": "Esposta la bandiera gialla: tutte le auto si rischierano per la ripartenza.",
+   "img": "ta/e24.webp"
+  },
+  {
+   "id": 25,
+   "en": "Blown Engine",
+   "nome": "Motore rotto",
+   "bandiera": "gialla",
+   "eff": "motore_rotto",
+   "testo": "L'auto con più segnalini Motore rompe il motore. Se più auto sono pari, usa la Barra squadre. Bandiera gialla e ripartenza. L'auto colpita si ritira dalla gara.",
+   "img": "ta/e25.webp"
+  }
+ ]
+}
