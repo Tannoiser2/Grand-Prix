@@ -1,7 +1,7 @@
 extends SceneTree
 ## Tante partite fra IA su tutte le piste, per scovare blocchi ed errori.
 func _init() -> void:
-	var piste := ["bucketeyo", "niedra", "gomez", "vasel", "yunta", "adriana", "pullinger", "verghn", "lanius"]
+	var piste := ["fraley", "snug", "wellington"] if OS.get_cmdline_user_args().size() > 1 else ["bucketeyo", "niedra", "gomez", "vasel", "yunta", "adriana", "pullinger", "verghn", "lanius", "fraley", "snug", "wellington"]
 	var seme := 100
 	var a := OS.get_cmdline_user_args()
 	var quante: int = int(a[0]) if a.size() > 0 else 1

@@ -241,7 +241,7 @@ static func pagine() -> Array:
 		["h", "Fine gara"],
 		["t", "A fine gara puoi rivedere tutta la gara di seguito e scaricare il LOG delle decisioni, utile per allenare la IA."],
 		["h", "Differenze dal gioco da tavolo"],
-		["t", "Le decisioni delle auto non attive sono automatiche come da regole. Nelle ripartenze le auto si schierano nelle due corsie più interne. Le piste Renay Heckman, Fraley, Snug Harbor e Wellington (espansioni) e la Crew Chief di Thunder Alley non sono ancora incluse."],
+		["t", "Le decisioni delle auto non attive sono automatiche come da regole. Nelle ripartenze le auto si schierano nelle due corsie più interne. Dell'espansione delle piste di Thunder Alley ci sono Fraley & Sons e gli ovali di Snug Harbor e Wellington; mancano Renay Heckman, i percorsi stradali di Snug Harbor e Wellington e la Crew Chief."],
 	]})
 	_pagine = P
 	return P

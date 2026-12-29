@@ -63,7 +63,7 @@ func _giro(a: Array) -> void:
 		"gioco", "gioco_ta":
 			var g := "GP" if sc == "gioco" else "TA"
 			main.cfg["gioco"] = g
-			main.cfg["pista"] = "bucketeyo" if g == "GP" else "adriana"
+			main.cfg["pista"] = (a[3] if a.size() > 3 else "bucketeyo") if g == "GP" else (a[3] if a.size() > 3 else "adriana")
 			main.cfg["giri"] = 2
 			main.modo = "locale"
 			main._avvia_gara([{"nome": "Stefano", "tipo": "umano", "forza": 2, "squadra": 0, "colore": 0},

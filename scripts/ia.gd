@@ -78,6 +78,8 @@ func valuta(g: int, pos: PackedInt32Array, dg: PackedInt32Array, extra_usura := 
 		var u: int = m.n_usure(a) + int(extra_usura.get(a["id"], 0))
 		var cc: int = int(a["rischio"]) + int(extra_cc.get(a["id"], 0))
 		v -= _costo_usura(u) + cc * (1.2 if forza >= 2 else 0.6)
+		if forza >= 2:
+			v -= _rischi_posizione(a, c, n, lista, rank)
 		if o == g:
 			mio += v
 		else:
@@ -85,6 +87,26 @@ func valuta(g: int, pos: PackedInt32Array, dg: PackedInt32Array, extra_usura := 
 			conta[o] = true
 	n_altri = max(1, conta.size())
 	return mio - altri / float(n_altri) * (0.8 if forza >= 2 else 0.4)
+
+## consigli dei giocatori esperti (ElusiveMeeple, InsideGMT): non restare isolati in fondo al gruppo,
+## stare lontani dal muro esterno (eventi «Strisciata sul muro»), evitare due segnalini dello stesso tipo
+## (gli eventi colpiscono chi ne ha di più), in Thunder Alley stare nel settore del leader dà il bonus di testa
+func _rischi_posizione(a: Dictionary, c: int, n: int, lista: Array, rank: Dictionary) -> float:
+	var r := 0.0
+	if m.pista.pit(c):
+		return 0.0
+	var ta: bool = m.st["gioco"] == "TA"
+	if ta and c == m.pista.esterna(m.pista.s_of(c)):
+		r += 0.6
+	for t in a["usura"]:
+		if int(a["usura"][t]) >= 2:
+			r += 0.8
+	var pos: int = rank.get(a["id"], 0)
+	if pos == lista.size():
+		r += 1.5
+	if ta and pos == 1:
+		r -= 1.0
+	return r
 
 func _costo_usura(u: int) -> float:
 	if u <= 0:
@@ -350,7 +372,8 @@ func box(g: int) -> Dictionary:
 			for t in Dati.TEMP_TA:
 				tmp += int(a["usura"].get(t, 0))
 			var rip: String = m.st.get("ripartenza", "")
-			if (tmp >= 2 or (tmp >= 1 and rip != "") or m.n_usure(a) >= 4) and not vicino_fine:
+			# box con 3 segnalini temporanei, o prima con la gialla (costa meno posizioni)
+			if (tmp >= 3 or (tmp >= 1 and rip != "") or (tmp >= 2 and m.n_usure(a) >= 3)) and not vicino_fine:
 				d["box"] = true
 			if a.get("box_forzato") != null:
 				d["box"] = true

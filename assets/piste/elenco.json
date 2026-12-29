@@ -79,5 +79,32 @@
   "giri": 3,
   "settori": 32,
   "caselle": 96
+ },
+ {
+  "id": "fraley",
+  "nome": "Fraley & Sons Dirt Oval",
+  "luogo": "Louisa, Kentucky",
+  "gioco": "TA",
+  "giri": 4,
+  "settori": 28,
+  "caselle": 96
+ },
+ {
+  "id": "snug",
+  "nome": "Snug Harbor (ovale)",
+  "luogo": "Lavallette, New Jersey",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 62,
+  "caselle": 245
+ },
+ {
+  "id": "wellington",
+  "nome": "Wellington (ovale)",
+  "luogo": "South St. Paul, Minnesota",
+  "gioco": "TA",
+  "giri": 3,
+  "settori": 37,
+  "caselle": 154
  }
 ]

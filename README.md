@@ -13,9 +13,10 @@ Si gioca su https://tannoiser2.github.io/Grand-Prix/
   Rischio, usura e penalità, gomme morbide/dure/bagnato e cambio obbligatorio, meteo, carte Evento con
   bandiere, zona di sicurezza, NPC di squadra e neutrali, soste ai box, ripartenze con gialla, doppia gialla
   e rossa, linea verde, doppiaggi, punteggi (GP 25-18-15..., TA 46-42-41... con i bonus di testa).
-- **Nove piste** ricostruite casella per casella dalle immagini originali (`tools/piste`, analisi con
+- **Dodici piste** ricostruite casella per casella dalle immagini originali (`tools/piste`, analisi con
   OpenCV): Bucketeyo Park, Niedra Cebulskie Speedway, Circuito Dr. Tomás Gómez, Vasel Towers Circuit,
-  Yunta Brothers Velodrome, Saint Adriana Speedway, Pullinger's Pyramid, Verghn's Grove, Launius Raceway.
+  Yunta Brothers Velodrome, Saint Adriana Speedway, Pullinger's Pyramid, Verghn's Grove, Launius Raceway
+  e, dall'espansione delle piste, Fraley & Sons Dirt Oval e gli ovali di Snug Harbor e Wellington.
 - **Tutte le carte** (78 Corsa + 32 Evento di GP, 84 Corsa + 26 Evento di TA) tradotte in italiano
   sulla grafica originale.
 - **IA** per ogni posto (Facile, Media, Forte), anche gare di sole IA. Valuta le mosse con i punti che
@@ -43,5 +44,6 @@ sulla pista e «Conferma».
 
 ## Da fare
 
-- Piste delle espansioni ancora da ricostruire: Renay Heckman, Fraley & Sons Dirt Oval, Snug Harbor, Wellington.
+- Renay Heckman e i percorsi stradali (infield) di Snug Harbor e Wellington: hanno tratti in comune e incroci
+  con l'ovale, che il motore a settori in fila non gestisce ancora.
 - Espansione Crew Chief di Thunder Alley.

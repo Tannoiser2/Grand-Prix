@@ -119,14 +119,25 @@ def disegna(R,path,extra=None):
     cv2.imwrite(path,im)
 
 def trova(R,p):
-    if not isinstance(p,(list,tuple)): return p
+    if not isinstance(p,(list,tuple)): return int(p)
     H,W=R['shape'][:2]; x,y=p[0]*W,p[1]*H
     for j,c in enumerate(R['cells']):
         if cv2.pointPolygonTest(c['c'],(float(x),float(y)),False)>=0: return j
+    d=[((c['cx']-x)**2+(c['cy']-y)**2,j) for j,c in enumerate(R['cells'])]
+    m=min(d)
+    if m[0]<30*30: return m[1]
     raise Exception(('nessuna casella in',p))
 
 def applica_fix(R, fix):
     cells=R['cells']; lat=R['lat']; fwd=R['fwd']
+    fix=dict(fix)
+    if 'togli_poli' in fix:
+        H,W=R['shape'][:2]; extra=[]
+        for poly in fix.pop('togli_poli'):
+            pp=np.array([[x*W,y*H] for x,y in poly],np.float32)
+            for j in R['main']:
+                if cv2.pointPolygonTest(pp,(float(cells[j]['cx']),float(cells[j]['cy'])),False)>=0: extra.append(j)
+        fix['togli']=list(fix.get('togli',[]))+extra
     fix={k:([[trova(R,a),trova(R,b)] for a,b in v] if k!='togli' else [trova(R,a) for a in v]) for k,v in fix.items()}
     for a,b in fix.get('lat',[]):
         fwd[a].discard(b); fwd[b].discard(a); lat[a].add(b); lat[b].add(a)
@@ -244,6 +255,15 @@ def pit_giallo(R, soglia=30):
 def esporta(R, t, pit_val=90):
     cells=R['cells']; S=R['sectors']; so=R['sec_of']
     if t.get('pit')=='giallo': pit_giallo(R, t.get('soglia_giallo',30))
+    if t.get('pit')=='interna':
+        # la banchina è la corsia più interna di ogni settore (la più vicina al centro della pista)
+        cx=np.mean([cells[j]['cx'] for j in R['main']]); cy=np.mean([cells[j]['cy'] for j in R['main']])
+        for cc in S:
+            for x in cc: cells[x]['val']=50
+            ends=[x for x in cc if len([z for z in R['lat'][x] if z in cc])<=1] if len(cc)>1 else []
+            if len(ends)==2:
+                d=lambda x:(cells[x]['cx']-cx)**2+(cells[x]['cy']-cy)**2
+                cells[min(ends,key=d)]['val']=200
     pits=set(j for j in R['main'] if cells[j]['val']>pit_val)
     # la corsia dei box: due vicini box per casella box (i più "attaccati")
     PG={}

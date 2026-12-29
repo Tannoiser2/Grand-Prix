@@ -263,9 +263,10 @@ func _prepara() -> void:
 	# piste
 	var py := 132 + gh
 	UI.metti(hud, UI.testo("PISTA", 26, UI.GIALLO, UI.f_forte), Rect2(mx, py, 200, 34))
-	var ncol := 3
-	var tw := (colw - 2 * 12) / ncol
-	var th := minf(tw * .62, (H - py - 260) / 3 - 34)
+	var ncol := 3 if Dati.piste.size() <= 9 else 4
+	var nrig := int(ceil(float(Dati.piste.size()) / ncol))
+	var tw := (colw - (ncol - 1) * 12) / ncol
+	var th := minf(tw * .62, (H - py - 250) / nrig - 34)
 	tw = minf(tw, th / .62)
 	var k := 0
 	for p in Dati.piste:
@@ -286,12 +287,12 @@ func _prepara() -> void:
 		UI.metti(hud, b, Rect2(cx, cy, tw, th + 32))
 		var q := UI.quadro(load("res://assets/piste/mini/%s.webp" % pid), Vector2(tw - 8, th - 6))
 		UI.metti(b, q, Rect2(4, 4, tw - 8, th - 6))
-		var nm := UI.testo(p["nome"], UI.px_per(p["nome"], UI.f_forte, 20, tw - 12), UI.BIANCO if on else Color(1, 1, 1, .75), UI.f_forte)
+		var nm := UI.testo(p["nome"], UI.px_per(p["nome"], UI.f_forte, 19, tw - 12), UI.BIANCO if on else Color(1, 1, 1, .75), UI.f_forte)
 		nm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		UI.metti(b, nm, Rect2(6, th, tw - 12, 30))
 		k += 1
 	# giri, meteo, griglia
-	var oy := py + 40 + 3 * (th + 40) + 4
+	var oy := py + 40 + nrig * (th + 40) + 4
 	UI.metti(hud, UI.testo("GIRI", 24, UI.GIALLO, UI.f_forte), Rect2(mx, oy, 70, 44))
 	var meno := UI.bottone2("-", func():
 		cfg["giri"] = max(1, int(cfg["giri"]) - 1)
